@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Nature World</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:#f0f8f5;
+}
+
+/* Header */
+
+header{
+background:#2e7d32;
+color:white;
+text-align:center;
+padding:20px;
+animation:fadein 2s;
+}
+
+/* Navigation */
+
+nav{
+background:#66bb6a;
+padding:10px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:15px;
+text-decoration:none;
+font-size:18px;
+font-weight:bold;
+}
+
+/* Background Video */
+
+.video-section{
+position:relative;
+height:400px;
+overflow:hidden;
+}
+
+.video-section video{
+width:100%;
+}
+
+.video-text{
+position:absolute;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+color:white;
+font-size:40px;
+background:rgba(0,0,0,0.5);
+padding:10px;
+}
+
+/* Gallery */
+
+.gallery{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+padding:20px;
+}
+
+.gallery img{
+width:300px;
+margin:10px;
+border-radius:10px;
+transition:transform 0.5s;
+}
+
+.gallery img:hover{
+transform:scale(1.1);
+}
+
+/* Contact Form */
+
+.contact{
+background:white;
+padding:20px;
+margin:20px;
+border-radius:10px;
+box-shadow:0px 0px 10px gray;
+width:300px;
+margin-left:auto;
+margin-right:auto;
+}
+
+.contact input, textarea{
+width:100%;
+padding:8px;
+margin:8px 0;
+}
+
+.contact button{
+background:#2e7d32;
+color:white;
+padding:10px;
+border:none;
+cursor:pointer;
+}
+
+/* Footer */
+
+footer{
+background:#2e7d32;
+color:white;
+text-align:center;
+padding:10px;
+margin-top:20px;
+}
+
+/* Animation */
+
+@keyframes fadein{
+from{opacity:0;}
+to{opacity:1;}
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>🌿 Nature World</h1>
+<p>Explore the beauty of nature</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Gallery</a>
+<a href="#">Contact</a>
+</nav>
+
+<!-- Background Video -->
+
+<section class="video-section">
+
+<video autoplay muted loop>
+<source src="https://www.w3schools.com/howto/rain.mp4" type="video/mp4">
+</video>
+
+<div class="video-text">Welcome to Nature</div>
+
+</section>
+
+<!-- Image Gallery -->
+
+<h2 style="text-align:center">🖼️ Nature Image Gallery</h2>
+
+<div class="gallery">
+
+<img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470">
+
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee">
+
+<img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e">
+
+<img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b">
+
+</div>
+
+<!-- Contact Form -->
+
+<h2 style="text-align:center">✉️ Contact Us</h2>
+
+<div class="contact">
+
+<form>
+
+<label>Name</label>
+<input type="text" placeholder="Enter your name">
+
+<label>Email</label>
+<input type="email" placeholder="Enter your email">
+
+<label>Message</label>
+<textarea rows="4"></textarea>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+</div>
+
+<footer>
+<p>© 2026 Nature World | Protect Nature 🌍</p>
+</footer>
+
+</body>
+</html>
